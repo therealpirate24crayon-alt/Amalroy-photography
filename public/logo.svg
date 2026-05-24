@@ -1,0 +1,11 @@
+<svg width="520" height="72" viewBox="0 0 520 72" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">amalroy_photography</title>
+  <desc id="desc">Minimal wordmark logo for amalroy_photography</desc>
+  <rect x="6" y="13" width="48" height="39" rx="9" stroke="#1C1C1C" stroke-width="4"/>
+  <path d="M18 13.5H42L36.5 7.5H23.5L18 13.5Z" fill="#1C1C1C"/>
+  <circle cx="30" cy="32.5" r="10.5" stroke="#1C1C1C" stroke-width="4"/>
+  <circle cx="45" cy="23" r="3.2" fill="#1C1C1C"/>
+  <text x="72" y="34" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="5" fill="#1C1C1C">AMALROY</text>
+  <text x="75" y="55" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="8" fill="#6F6A63">PHOTOGRAPHY</text>
+  <line x1="72" y1="43" x2="492" y2="43" stroke="#1C1C1C" stroke-opacity="0.16"/>
+</svg>
